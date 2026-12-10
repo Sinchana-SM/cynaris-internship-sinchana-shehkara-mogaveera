@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -9,7 +10,7 @@ venv/
 .env
 .env.*
 
-# Generated outputs (uncomment if outputs should not be committed)
+# Generated outputs
 # output/*
 
 # Editor / OS
