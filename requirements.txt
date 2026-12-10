@@ -1,0 +1,3 @@
+# Minimal starter dependencies.
+# Add only packages required by your assigned task.
+pytest>=8.0
